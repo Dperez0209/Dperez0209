@@ -49,7 +49,7 @@ La implantación la empezó un agente externo; cuando esa relación terminó, la
 
 **Mantenimiento y migración de sistemas heredados** — Access 97 · VBA · SQL Server · PHP · *en curso*
 
-Mantengo código que no escribí yo. El SIF del anterior desarrollador, en Access 97: lo he leído y lo estoy pasando a Access actual con SQL Server (tablas espejo de las que tira VeriFactu), sin ampliarlo. Y el portal B2B, en PHP 5.6, con una versión nueva en PHP 8 mejor estructurada.
+Mantengo código que no escribí yo. El SIF del anterior desarrollador, en Access 97: lo he leído y lo estoy pasando a Access actual con SQL Server (tablas espejo de las que tira VeriFactu), sin ampliarlo. Y el portal B2B, del que hago una versión nueva en PHP 8 mejor estructurada.
 
 **SGA (sistema de gestión de almacén) a medida y orquestación** — Access/VBA · SQL Server · Python · *más de 15 años en producción*
 
