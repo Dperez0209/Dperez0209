@@ -14,7 +14,7 @@ Estoy abierto a nuevas oportunidades en desarrollo y consultoría técnica (ERP,
 
 **Servicio de facturación VeriFactu** — C# · .NET · Odoo 18 · SQL Server · Docker · *en desarrollo*
 
-Las facturas de la empresa salen de un SIF (sistema informático de facturación) en Access 97 que no se puede rehacer de un día para otro, y con VeriFactu tienen que llegar a Hacienda. Un servicio de Windows en C# las envía una a una, en cola, a Odoo 18 por XML-RPC, y el módulo de VeriFactu las remite a la AEAT. Después recoge los resultados y los guarda en SQL Server.
+Integración de la facturación existente con Odoo para cumplir con VeriFactu. Un servicio de Windows en C# envía las facturas una a una, en cola, a Odoo 18 por XML-RPC, y el módulo de VeriFactu las remite a la AEAT. Después recoge los resultados y los guarda en SQL Server.
 
 Además de enviarlas, cumple la normativa fiscal:
 
@@ -23,7 +23,7 @@ Además de enviarlas, cumple la normativa fiscal:
 - Genera rectificativas con su factura de referencia
 - Respeta la numeración correlativa de cada serie y, si cae el servicio o el servidor de Odoo, comprueba y recupera las facturas huérfanas
 
-Los criterios fiscales los he cerrado directamente con la gestoría, y las pruebas ya se ejecutan contra un entorno en Docker.
+Las pruebas ya se ejecutan contra un entorno en Docker.
 
 **Integración de expediciones con la central de transporte** — C# · .NET · multihilo · *en producción*
 
@@ -33,7 +33,7 @@ Aplicación de escritorio conectada al web service de la red de transporte, para
 - Filtros de mapeo configurables desde la UI, según el formato del fichero
 - Por capas, multihilo y con actualizaciones automáticas
 
-En producción desde marzo de 2026 en cuatro equipos de la empresa y seis puestos de clientes, y creciendo.
+En producción desde marzo de 2026, en la empresa y en clientes.
 
 **API de integración de pedidos** — PHP · SQL Server · MySQL · Firebase · *en producción*
 
@@ -45,11 +45,11 @@ La usan los operarios en las PDAs para las salidas de mercancía: stock, ubicaci
 
 **Implantación de Odoo 18** — Python · Odoo 18 · XML · *desde enero de 2026, en curso*
 
-La implantación la empezó un agente externo; cuando esa relación terminó, la empresa decidió seguir con desarrollo propio y me tocó a mí, aprendiendo sobre la marcha. He personalizado contactos y productos con herencia de modelos y vistas. Hoy trabajo en paralelo con el proveedor actual del cloud de Odoo, que configura la parte fiscal y migra la contabilidad desde Sage, y con la gestoría, que marca los criterios fiscales.
+Continúo la implantación con desarrollo propio. He personalizado contactos y productos con herencia de modelos y vistas.
 
-**Mantenimiento y migración de sistemas heredados** — Access 97 · VBA · SQL Server · PHP · *en curso*
+**Mantenimiento y migración de sistemas heredados** — Access · VBA · SQL Server · PHP · *en curso*
 
-Mantengo código que no escribí yo. El SIF del anterior desarrollador, en Access 97: lo he leído y lo estoy pasando a Access actual con SQL Server (tablas espejo de las que tira VeriFactu), sin ampliarlo. Y el portal B2B, del que hago una versión nueva en PHP 8 mejor estructurada.
+Migración de sistemas heredados: llevo la facturación a Access actual con SQL Server y hago una versión nueva del portal B2B en PHP 8, mejor estructurada.
 
 **SGA (sistema de gestión de almacén) a medida y orquestación** — Access/VBA · SQL Server · Python · *más de 15 años en producción*
 
